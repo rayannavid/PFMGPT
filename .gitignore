@@ -1,0 +1,83 @@
+# محیط مجازی Python
+venv/
+env/
+ENV/
+.venv/
+
+# فایل‌های کامپایل شده Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# فایل‌های توزیع و بسته‌بندی
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# فایل‌های داده و دیتابیس
+*.db
+*.sqlite
+*.sqlite3
+*.json
+*.csv
+*.xlsx
+pfm_data.json
+pfm_advanced.json
+
+# فایل‌های لاگ
+*.log
+pip-log.txt
+
+# فایل‌های IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# فایل‌های مدل ML (اگر خیلی بزرگ باشند)
+*.pkl
+*.pickle
+*.h5
+*.pth
+models/
+
+# فایل‌های محیط و تنظیمات
+.env
+.env.local
+*.env
+
+# فایل‌های موقت
+*.tmp
+*.temp
+.cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
